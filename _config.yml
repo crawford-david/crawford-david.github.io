@@ -1,0 +1,13 @@
+title: David Crawford
+description: Software developer with over twenty years of experience. Custom software for your business.
+url: https://crawford-david.github.io
+markdown: kramdown
+kramdown:
+  input: GFM
+plugins:
+  - jekyll-seo-tag
+contact:
+  email: davidacrawford@hotmail.com
+  linkedin: https://www.linkedin.com/in/david-crawford-b741a835a
+exclude:
+  - README.md

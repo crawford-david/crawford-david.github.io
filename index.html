@@ -1,0 +1,111 @@
+---
+layout: default
+title: David Crawford
+---
+<div class="wrap">
+  <section class="hero">
+    <p class="eyebrow">Software developer</p>
+    <h1>David Crawford</h1>
+    <p class="lead">
+      Developer with over twenty years of experience. Contact me about building custom software
+      for your business, or to see if there's a match for other work.
+    </p>
+    <div class="buttons">
+      <a class="btn primary" href="mailto:{{ site.contact.email }}">Email me</a>
+      <a class="btn secondary" href="{{ site.contact.linkedin }}">LinkedIn</a>
+    </div>
+  </section>
+
+  <section id="featured">
+    <p class="eyebrow">Featured project</p>
+    <div class="featured">
+      <div class="media">
+        <img src="{{ '/docs/assets/HEPStudio/hep_studio_devices.jpg' | relative_url }}" alt="HEP Studio on a tablet and a phone">
+      </div>
+      <div class="body">
+        <img class="logo" src="{{ '/docs/assets/HEPStudio/hep_studio_logo.png' | relative_url }}" alt="HEP Studio logo">
+        <h3>HEP Studio</h3>
+        <p>
+          A home exercise program platform for physical, occupational and speech therapy clinics.
+          Therapists build personalized programs from a shared exercise library, and patients open
+          them on their phone through a secure link, with no account needed.
+        </p>
+        <ul class="tags">
+          <li>React</li><li>Vite</li><li>Supabase</li><li>Postgres</li><li>Vercel</li><li>Stripe</li>
+        </ul>
+        <div class="buttons">
+          <a class="btn primary" href="https://hep-studio.vercel.app">Visit HEP Studio</a>
+          <a class="btn secondary" href="{{ '/hep-studio/' | relative_url }}">Learn more</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <p class="section-intro">Business software and games I've designed and built.</p>
+    <div class="grid">
+
+      <article class="card">
+        <div class="thumb"><img src="{{ '/docs/assets/GravGolf/gameplay_trails.png' | relative_url }}" alt="GravGolf gameplay with probe trails"></div>
+        <div class="body">
+          <h3>GravGolf</h3>
+          <p>A 2D space mini-golf puzzle game. Slingshot a probe around planets, through wormholes and past black holes, then build your own levels in the editor.</p>
+          <ul class="tags"><li>Godot 4.6</li><li>GDScript</li><li>Game design</li></ul>
+          <a class="links" href="{{ '/gravgolf/' | relative_url }}">See screenshots and video &rarr;</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb"><img src="{{ '/docs/assets/NovaHorizon/fleet_battle.png' | relative_url }}" alt="Nova Horizon fleet battle"></div>
+        <div class="body">
+          <h3>Nova Horizon</h3>
+          <p>A 2D space trading and combat RPG that runs in the browser: over 100 star systems, a dozen factions, real-time fleet battles, and touch and gamepad controls.</p>
+          <ul class="tags"><li>TypeScript</li><li>Browser game</li><li>Mobile and gamepad</li></ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb text" style="background:#123a6b">MyDailyNav</div>
+        <div class="body">
+          <h3>MyDailyNav</h3>
+          <p>A subscription app that plans a field worker's daily route around every client's availability window, with a pay estimate before the first mile. The routing problem is solved right in the browser, so changes recompute instantly.</p>
+          <ul class="tags"><li>Next.js</li><li>Supabase</li><li>Stripe</li><li>Route optimization</li></ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb text" style="background:#0f5c4d">Cleaning Operations</div>
+        <div class="body">
+          <h3>Cleaning operations app</h3>
+          <p>One app for many cleaning companies: recurring schedules, a QR and GPS time clock, timesheets, time-off accrual, reports and billing. Staff use an installable mobile web app, in English and Spanish.</p>
+          <ul class="tags"><li>Next.js</li><li>Supabase</li><li>Stripe</li><li>Twilio</li><li>PWA</li></ul>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="thumb text" style="background:#4a2c6e">MyCFO</div>
+        <div class="body">
+          <h3>MyCFO</h3>
+          <p>A personal CFO for a household: income and expenses, rental properties, side businesses, investments, debts, budgets and an accountant-ready tax export, all kept locally in a single file.</p>
+          <ul class="tags"><li>TypeScript</li><li>SQLite</li><li>Personal finance</li></ul>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <h2>Let's work together</h2>
+      <p class="section-intro">
+        Need custom software for your business, or think there's a match for other work?
+        I'd like to hear from you.
+      </p>
+      <div class="buttons">
+        <a class="btn primary" href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a>
+        <a class="btn secondary" href="{{ site.contact.linkedin }}">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+</div>
